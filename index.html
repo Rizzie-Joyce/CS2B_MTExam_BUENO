@@ -1,0 +1,123 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ilocos Sur Tourism</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="site-title">Ilocos Sur</h1>
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <button id="navToggle" class="nav-toggle" aria-expanded="false">☰</button>
+        <ul id="navList" class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+      <div class="cart-indicator" aria-hidden="true"><span id="cartCount"></span></div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <img src="SCAPE.jpg" alt="Ilocos Sur landscape" class="hero-img">
+      <div class="hero-text">
+        <h2>Explore Ilocos Sur</h2>
+        <p>Discover scenic coastal views, heritage towns, and local crafts.</p>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <section class="feature">
+      <h3>Feature Presentation</h3>
+      <div class="feature-card">
+        <img src="LAND.jpg" alt="Feature photo" />
+        <div>
+          <h4>Heritage Towns & Coastal Views</h4>
+          <p>This feature highlights cultural heritage, historic churches, and dramatic coastline scenery.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="tourist-spots">
+      <h3>Tourist Spots & Adventures</h3>
+
+      <article class="spot">
+        <h4>Bantay Church Bell Tower</h4>
+        <p>Perched over the town, the bell tower offers panoramic views and historical significance. A short climb rewards visitors with sweeping vistas of the town and sea. The site is a great spot for photos and reflection.</p>
+        <p class="hashtags">#heritage #panorama #bantay #history #photospot</p>
+      </article>
+
+      <article class="spot">
+        <h4>Vigan Calle Crisologo</h4>
+        <p>Historic cobblestone streets lined with Spanish-era houses and boutique stores. Horse-drawn carriages and local crafts make it a charming cultural walk. Nighttime lighting gives it a magical atmosphere.</p>
+        <p class="hashtags">#vigan #culturalwalk #cobblestones #antique #localcrafts</p>
+      </article>
+
+      <article class="spot">
+        <h4>Sinait Surf & Coastal Adventure</h4>
+        <p>Thrilling waves ideal for beginner and intermediate surfers with local guides available. The coastline also features tide pools and rock formations to explore. Local seafood eateries are nearby.</p>
+        <p class="hashtags">#surfing #coastline #adventure #marine #seafood</p>
+      </article>
+
+    </section>
+
+    <section class="products">
+      <h3>Local Products</h3>
+      <p>Support local artisans — a curated selection of 12 products. Use Add / Remove to Cart to simulate shopping.</p>
+
+      <div class="product-grid">
+     
+        <div class="product-card" data-id="1" data-price="150.00">
+          <img src="woven.jpg" alt="Product 1">
+          <h4> woven bag</h4>
+          <p class="product-desc">Handmade woven carry bag with native motifs.</p>
+          <p class="product-price">₱150.00</p>
+          <div class="product-actions">
+            <button class="btn add-to-cart">Add to Cart</button>
+            <button class="btn remove-from-cart">Remove</button>
+          </div>
+        </div>
+        <br>
+        <div class="product-card" data-id="2" data-price="250.00">
+          <img src="R.jpg" alt="Product 2">
+          <h4>Salted fish (Bagoong)</h4>
+          <p class="product-desc">Locally cured fish — a regional specialty.</p>
+          <p class="product-price">₱250.00</p>
+          <div class="product-actions">
+            <button class="btn add-to-cart">Add to Cart</button>
+            <button class="btn remove-from-cart">Remove</button>
+          </div>
+        </div>
+        <br>
+        <div class="product-card" data-id="3" data-price="120.00">
+          <img src="brunie.jpg" alt="Product 3">
+          <h4>Burnay Pottery</h4>
+          <p class="product-desc">Traditional burnay jar from local potters.</p>
+          <p class="product-price">₱120.00</p>
+          <div class="product-actions">
+            <button class="btn add-to-cart">Add to Cart</button>
+            <button class="btn remove-from-cart">Remove</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Ilocos Sur Tourism </p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

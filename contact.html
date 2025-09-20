@@ -1,0 +1,93 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact Us — Ilocos Sur</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="site-title">Ilocos Sur</h1>
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <button id="navToggle2" class="nav-toggle" aria-expanded="false">☰</button>
+        <ul id="navList2" class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero small">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <p>Questions? Send us a message and we'll get back to you.</p>
+    </div>
+  </section>
+
+  <div class="container contact-layout">
+    <main class="contact-main">
+      
+      <section class="contact-banner">
+        <h3>Get in touch</h3>
+        <p>Please fill out the form below or use the contact details on the right.</p>
+      </section>
+
+      <section class="contact-form">
+        <form id="contactForm">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="title">Title</label>
+          <input type="text" id="title" name="title">
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+
+          <button type="submit" class="btn">Submit</button>
+        </form>
+      </section>
+
+      <section class="contact-map">
+        <h4>Our Location</h4>
+        
+        <div class="map-wrap">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15442.782244431097!2d120.38694855894452!3d17.57476382699379!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x338ec67d1319a99b%3A0xd38b8d7f6f4e9c1c!2sCalle%20Crisologo%2C%20Vigan%20City%2C%20Ilocos%20Sur!5e0!3m2!1sen!2sph!4v1695199829153!5m2!1sen!2sph"
+            style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+
+        <div class="locale-info">
+          <p><strong>Address:</strong> Vigan City, Ilocos Sur, Philippines</p>
+          <p><strong>Phone:</strong> +63 945 788 4177 </p>
+          <p><strong>Email:</strong> maricarannaguey@gmail.com</p>
+        </div>
+      </section>
+
+    </main>
+
+    <aside class="profile-aside">
+      <img src="Riz.jpg" alt="Your Portrait" class="portrait">
+      <h4>Your Name</h4>
+      <p>Web Developer / Student</p>
+
+      <ul class="person-info">
+        <li><strong>Email:</strong> rizziejoycebueno@gmail.com</li>
+        <li><strong>Phone:</strong> +63 936 293 2029</li>
+        <li><strong>Location:</strong> Salcedo, Ilocos Sur</li>
+      </ul>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year2"></span> Ilocos Sur Tourism</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
